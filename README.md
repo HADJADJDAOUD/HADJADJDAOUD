@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a 4th-year student at **ESI Algiers** (École nationale Supérieure d'Informatique), specializing in **Intelligent Systems and Data (SID)**. I build full-stack applications and machine learning systems, with a growing focus on **Arabic NLP** and **quantum computing**.
+I'm a 5th-year student at **ESI Algiers** (École nationale Supérieure d'Informatique), specializing in **Intelligent Systems and Data (SID)**. I build full-stack applications and machine learning systems, with a growing focus on **Arabic NLP** and **quantum computing**.
 
 - 🔭 Currently working on: **Arabic Poetry Search Engine** & **Arabic Book Digitization system**
 - 📫 Reach me: **daoudhdj@gmail.com** , **md_hadjadj@esi.dz**
